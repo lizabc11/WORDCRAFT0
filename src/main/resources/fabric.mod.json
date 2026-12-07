@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "wordcraft",
+  "version": "${version}",
+  "name": "Wordcraft",
+  "description": "Aprende vocabulario en inglés mientras juegas: verbos irregulares según tus acciones, palabras raras según el entorno, diccionario y retos.",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.wordcraft.Wordcraft"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

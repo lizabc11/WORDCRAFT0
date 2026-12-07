@@ -1,0 +1,2616 @@
+{
+ "verbs": [
+  {
+   "base": "break",
+   "past": "broke",
+   "pp": "broken",
+   "es": "romper",
+   "tier": 1,
+   "trigger": "break",
+   "ex": "I broke the stone with my pickaxe."
+  },
+  {
+   "base": "cut",
+   "past": "cut",
+   "pp": "cut",
+   "es": "cortar",
+   "tier": 1,
+   "trigger": "break",
+   "ex": "I cut the vines with my shears."
+  },
+  {
+   "base": "dig",
+   "past": "dug",
+   "pp": "dug",
+   "es": "cavar",
+   "tier": 1,
+   "trigger": "dig",
+   "ex": "I dug a deep hole in the dirt."
+  },
+  {
+   "base": "find",
+   "past": "found",
+   "pp": "found",
+   "es": "encontrar",
+   "tier": 1,
+   "trigger": "find",
+   "ex": "I found diamonds in the cave!"
+  },
+  {
+   "base": "seek",
+   "past": "sought",
+   "pp": "sought",
+   "es": "buscar",
+   "tier": 2,
+   "trigger": "find",
+   "ex": "I sought a stronghold for days."
+  },
+  {
+   "base": "behold",
+   "past": "beheld",
+   "pp": "beheld",
+   "es": "contemplar",
+   "tier": 3,
+   "trigger": "find",
+   "ex": "I beheld the dragon's lair."
+  },
+  {
+   "base": "build",
+   "past": "built",
+   "pp": "built",
+   "es": "construir",
+   "tier": 1,
+   "trigger": "build",
+   "ex": "I built a house on the hill."
+  },
+  {
+   "base": "make",
+   "past": "made",
+   "pp": "made",
+   "es": "hacer, fabricar",
+   "tier": 1,
+   "trigger": "build",
+   "ex": "I made a sword from iron."
+  },
+  {
+   "base": "lay",
+   "past": "laid",
+   "pp": "laid",
+   "es": "colocar, poner",
+   "tier": 2,
+   "trigger": "build",
+   "ex": "I laid the foundation of my base."
+  },
+  {
+   "base": "weave",
+   "past": "wove",
+   "pp": "woven",
+   "es": "tejer",
+   "tier": 3,
+   "trigger": "build",
+   "ex": "Spiders wove webs across the cave."
+  },
+  {
+   "base": "hit",
+   "past": "hit",
+   "pp": "hit",
+   "es": "golpear",
+   "tier": 1,
+   "trigger": "hit",
+   "ex": "I hit the zombie twice."
+  },
+  {
+   "base": "fight",
+   "past": "fought",
+   "pp": "fought",
+   "es": "pelear",
+   "tier": 2,
+   "trigger": "hit",
+   "ex": "I fought the skeleton on the bridge."
+  },
+  {
+   "base": "strike",
+   "past": "struck",
+   "pp": "struck",
+   "es": "golpear, impactar",
+   "tier": 2,
+   "trigger": "hit",
+   "ex": "Lightning struck the tree."
+  },
+  {
+   "base": "slay",
+   "past": "slew",
+   "pp": "slain",
+   "es": "matar, dar muerte",
+   "tier": 3,
+   "trigger": "hit",
+   "ex": "The hero slew the dragon."
+  },
+  {
+   "base": "smite",
+   "past": "smote",
+   "pp": "smitten",
+   "es": "fulminar, golpear con fuerza",
+   "tier": 3,
+   "trigger": "hit",
+   "ex": "The knight smote the monster."
+  },
+  {
+   "base": "eat",
+   "past": "ate",
+   "pp": "eaten",
+   "es": "comer",
+   "tier": 1,
+   "trigger": "eat",
+   "ex": "I ate bread before the fight."
+  },
+  {
+   "base": "feed",
+   "past": "fed",
+   "pp": "fed",
+   "es": "alimentar",
+   "tier": 2,
+   "trigger": "eat",
+   "ex": "I fed the pigs some carrots."
+  },
+  {
+   "base": "drink",
+   "past": "drank",
+   "pp": "drunk",
+   "es": "beber",
+   "tier": 1,
+   "trigger": "drink",
+   "ex": "I drank a potion of healing."
+  },
+  {
+   "base": "sleep",
+   "past": "slept",
+   "pp": "slept",
+   "es": "dormir",
+   "tier": 1,
+   "trigger": "sleep",
+   "ex": "I slept in my bed all night."
+  },
+  {
+   "base": "dream",
+   "past": "dreamt",
+   "pp": "dreamt",
+   "es": "soñar",
+   "tier": 2,
+   "trigger": "sleep",
+   "ex": "I dreamt of a house made of diamonds."
+  },
+  {
+   "base": "lie",
+   "past": "lay",
+   "pp": "lain",
+   "es": "yacer, recostarse",
+   "tier": 3,
+   "trigger": "sleep",
+   "ex": "I lay in bed until dawn."
+  },
+  {
+   "base": "wake",
+   "past": "woke",
+   "pp": "woken",
+   "es": "despertar(se)",
+   "tier": 1,
+   "trigger": "wake",
+   "ex": "I woke up at sunrise."
+  },
+  {
+   "base": "rise",
+   "past": "rose",
+   "pp": "risen",
+   "es": "elevarse, salir (el sol)",
+   "tier": 2,
+   "trigger": "wake",
+   "ex": "The sun rose over the plains."
+  },
+  {
+   "base": "awake",
+   "past": "awoke",
+   "pp": "awoken",
+   "es": "despertar",
+   "tier": 3,
+   "trigger": "wake",
+   "ex": "The villagers awoke at dawn."
+  },
+  {
+   "base": "swim",
+   "past": "swam",
+   "pp": "swum",
+   "es": "nadar",
+   "tier": 1,
+   "trigger": "swim",
+   "ex": "I swam across the river."
+  },
+  {
+   "base": "sink",
+   "past": "sank",
+   "pp": "sunk",
+   "es": "hundirse",
+   "tier": 2,
+   "trigger": "swim",
+   "ex": "The boat sank in the ocean."
+  },
+  {
+   "base": "fall",
+   "past": "fell",
+   "pp": "fallen",
+   "es": "caer",
+   "tier": 1,
+   "trigger": "fall",
+   "ex": "I fell from the tall tower."
+  },
+  {
+   "base": "leap",
+   "past": "leapt",
+   "pp": "leapt",
+   "es": "saltar",
+   "tier": 2,
+   "trigger": "fall",
+   "ex": "I leapt over the lava."
+  },
+  {
+   "base": "run",
+   "past": "ran",
+   "pp": "run",
+   "es": "correr",
+   "tier": 1,
+   "trigger": "run",
+   "ex": "I ran away from the creeper."
+  },
+  {
+   "base": "flee",
+   "past": "fled",
+   "pp": "fled",
+   "es": "huir",
+   "tier": 2,
+   "trigger": "run",
+   "ex": "I fled from the skeletons."
+  },
+  {
+   "base": "tread",
+   "past": "trod",
+   "pp": "trodden",
+   "es": "pisar",
+   "tier": 3,
+   "trigger": "run",
+   "ex": "I trod carefully on the thin ice."
+  },
+  {
+   "base": "hurt",
+   "past": "hurt",
+   "pp": "hurt",
+   "es": "herir, doler",
+   "tier": 1,
+   "trigger": "hurt",
+   "ex": "The fall hurt a lot."
+  },
+  {
+   "base": "bite",
+   "past": "bit",
+   "pp": "bitten",
+   "es": "morder",
+   "tier": 2,
+   "trigger": "hurt",
+   "ex": "The spider bit me."
+  },
+  {
+   "base": "bleed",
+   "past": "bled",
+   "pp": "bled",
+   "es": "sangrar",
+   "tier": 2,
+   "trigger": "hurt",
+   "ex": "The warrior bled but kept fighting."
+  },
+  {
+   "base": "lose",
+   "past": "lost",
+   "pp": "lost",
+   "es": "perder",
+   "tier": 1,
+   "trigger": "hurt",
+   "ex": "I lost half my health."
+  },
+  {
+   "base": "burst",
+   "past": "burst",
+   "pp": "burst",
+   "es": "reventar, estallar",
+   "tier": 2,
+   "trigger": "hurt",
+   "ex": "The cave wall burst and water flooded in."
+  },
+  {
+   "base": "sting",
+   "past": "stung",
+   "pp": "stung",
+   "es": "picar (un insecto)",
+   "tier": 3,
+   "trigger": "hurt",
+   "ex": "A bee stung me."
+  },
+  {
+   "base": "burn",
+   "past": "burnt",
+   "pp": "burnt",
+   "es": "quemar",
+   "tier": 2,
+   "trigger": "burn",
+   "ex": "I burnt my boots in the lava."
+  },
+  {
+   "base": "light",
+   "past": "lit",
+   "pp": "lit",
+   "es": "encender",
+   "tier": 2,
+   "trigger": "burn",
+   "ex": "I lit a torch."
+  },
+  {
+   "base": "fly",
+   "past": "flew",
+   "pp": "flown",
+   "es": "volar",
+   "tier": 1,
+   "trigger": "fly",
+   "ex": "I flew over the mountains with my elytra."
+  },
+  {
+   "base": "ride",
+   "past": "rode",
+   "pp": "ridden",
+   "es": "montar",
+   "tier": 1,
+   "trigger": "ride",
+   "ex": "I rode a horse to the village."
+  },
+  {
+   "base": "drive",
+   "past": "drove",
+   "pp": "driven",
+   "es": "conducir",
+   "tier": 2,
+   "trigger": "ride",
+   "ex": "I drove the minecart down the tunnel."
+  },
+  {
+   "base": "shoot",
+   "past": "shot",
+   "pp": "shot",
+   "es": "disparar",
+   "tier": 1,
+   "trigger": "shoot",
+   "ex": "I shot the skeleton with my bow."
+  },
+  {
+   "base": "draw",
+   "past": "drew",
+   "pp": "drawn",
+   "es": "tensar, dibujar",
+   "tier": 1,
+   "trigger": "shoot",
+   "ex": "I drew my bow and aimed."
+  },
+  {
+   "base": "throw",
+   "past": "threw",
+   "pp": "thrown",
+   "es": "lanzar",
+   "tier": 1,
+   "trigger": "shoot",
+   "ex": "I threw an ender pearl."
+  },
+  {
+   "base": "bring",
+   "past": "brought",
+   "pp": "brought",
+   "es": "traer",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I brought food for the trip."
+  },
+  {
+   "base": "catch",
+   "past": "caught",
+   "pp": "caught",
+   "es": "atrapar",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I caught a fish."
+  },
+  {
+   "base": "choose",
+   "past": "chose",
+   "pp": "chosen",
+   "es": "elegir",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I chose the iron sword."
+  },
+  {
+   "base": "give",
+   "past": "gave",
+   "pp": "given",
+   "es": "dar",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I gave emeralds to the villager."
+  },
+  {
+   "base": "take",
+   "past": "took",
+   "pp": "taken",
+   "es": "tomar, llevar",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I took the map with me."
+  },
+  {
+   "base": "see",
+   "past": "saw",
+   "pp": "seen",
+   "es": "ver",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I saw a village in the distance."
+  },
+  {
+   "base": "go",
+   "past": "went",
+   "pp": "gone",
+   "es": "ir",
+   "tier": 1,
+   "trigger": "",
+   "ex": "We went to the Nether."
+  },
+  {
+   "base": "come",
+   "past": "came",
+   "pp": "come",
+   "es": "venir",
+   "tier": 1,
+   "trigger": "",
+   "ex": "The zombies came at night."
+  },
+  {
+   "base": "know",
+   "past": "knew",
+   "pp": "known",
+   "es": "saber, conocer",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I knew where the cave was."
+  },
+  {
+   "base": "steal",
+   "past": "stole",
+   "pp": "stolen",
+   "es": "robar",
+   "tier": 1,
+   "trigger": "",
+   "ex": "The pillagers stole the village's food."
+  },
+  {
+   "base": "hide",
+   "past": "hid",
+   "pp": "hidden",
+   "es": "esconder(se)",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I hid in a cave."
+  },
+  {
+   "base": "grow",
+   "past": "grew",
+   "pp": "grown",
+   "es": "crecer",
+   "tier": 1,
+   "trigger": "",
+   "ex": "The wheat grew fast."
+  },
+  {
+   "base": "sing",
+   "past": "sang",
+   "pp": "sung",
+   "es": "cantar",
+   "tier": 1,
+   "trigger": "",
+   "ex": "The birds sang at sunrise."
+  },
+  {
+   "base": "sell",
+   "past": "sold",
+   "pp": "sold",
+   "es": "vender",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I sold wheat to the farmer."
+  },
+  {
+   "base": "buy",
+   "past": "bought",
+   "pp": "bought",
+   "es": "comprar",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I bought armor from the villager."
+  },
+  {
+   "base": "spend",
+   "past": "spent",
+   "pp": "spent",
+   "es": "gastar, pasar (tiempo)",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I spent the whole day mining."
+  },
+  {
+   "base": "hold",
+   "past": "held",
+   "pp": "held",
+   "es": "sostener",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I held the shield up."
+  },
+  {
+   "base": "keep",
+   "past": "kept",
+   "pp": "kept",
+   "es": "guardar, mantener",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I kept my best tools in a chest."
+  },
+  {
+   "base": "leave",
+   "past": "left",
+   "pp": "left",
+   "es": "dejar, irse",
+   "tier": 1,
+   "trigger": "",
+   "ex": "I left my base before dark."
+  },
+  {
+   "base": "creep",
+   "past": "crept",
+   "pp": "crept",
+   "es": "arrastrarse sigilosamente",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The creeper crept up behind me."
+  },
+  {
+   "base": "breed",
+   "past": "bred",
+   "pp": "bred",
+   "es": "criar",
+   "tier": 2,
+   "trigger": "",
+   "ex": "I bred cows on my farm."
+  },
+  {
+   "base": "shake",
+   "past": "shook",
+   "pp": "shaken",
+   "es": "sacudir",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The explosion shook the ground."
+  },
+  {
+   "base": "shine",
+   "past": "shone",
+   "pp": "shone",
+   "es": "brillar",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The sun shone on the lake."
+  },
+  {
+   "base": "tear",
+   "past": "tore",
+   "pp": "torn",
+   "es": "rasgar",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The wind tore the banner."
+  },
+  {
+   "base": "spin",
+   "past": "spun",
+   "pp": "spun",
+   "es": "girar",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The water wheel spun slowly."
+  },
+  {
+   "base": "grind",
+   "past": "ground",
+   "pp": "ground",
+   "es": "moler",
+   "tier": 2,
+   "trigger": "",
+   "ex": "I ground the wheat into flour."
+  },
+  {
+   "base": "spit",
+   "past": "spat",
+   "pp": "spat",
+   "es": "escupir",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The llama spat at me."
+  },
+  {
+   "base": "split",
+   "past": "split",
+   "pp": "split",
+   "es": "dividir",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The tunnel split into two paths."
+  },
+  {
+   "base": "swear",
+   "past": "swore",
+   "pp": "sworn",
+   "es": "jurar",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The villager swore he saw a ghost."
+  },
+  {
+   "base": "weep",
+   "past": "wept",
+   "pp": "wept",
+   "es": "llorar",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The ghast wept in the Nether."
+  },
+  {
+   "base": "hang",
+   "past": "hung",
+   "pp": "hung",
+   "es": "colgar",
+   "tier": 2,
+   "trigger": "",
+   "ex": "I hung a painting on the wall."
+  },
+  {
+   "base": "deal",
+   "past": "dealt",
+   "pp": "dealt",
+   "es": "infligir, repartir",
+   "tier": 2,
+   "trigger": "",
+   "ex": "The sword dealt a lot of damage."
+  },
+  {
+   "base": "understand",
+   "past": "understood",
+   "pp": "understood",
+   "es": "entender",
+   "tier": 2,
+   "trigger": "",
+   "ex": "I understood the villager's trade."
+  },
+  {
+   "base": "kneel",
+   "past": "knelt",
+   "pp": "knelt",
+   "es": "arrodillarse",
+   "tier": 3,
+   "trigger": "",
+   "ex": "The knight knelt before the king."
+  },
+  {
+   "base": "cling",
+   "past": "clung",
+   "pp": "clung",
+   "es": "aferrarse",
+   "tier": 3,
+   "trigger": "",
+   "ex": "I clung to the cliff."
+  },
+  {
+   "base": "forsake",
+   "past": "forsook",
+   "pp": "forsaken",
+   "es": "abandonar",
+   "tier": 3,
+   "trigger": "",
+   "ex": "They forsook the old mine."
+  },
+  {
+   "base": "forbid",
+   "past": "forbade",
+   "pp": "forbidden",
+   "es": "prohibir",
+   "tier": 3,
+   "trigger": "",
+   "ex": "The king forbade anyone to enter."
+  },
+  {
+   "base": "sow",
+   "past": "sowed",
+   "pp": "sown",
+   "es": "sembrar",
+   "tier": 3,
+   "trigger": "",
+   "ex": "I sowed seeds in the field."
+  },
+  {
+   "base": "bind",
+   "past": "bound",
+   "pp": "bound",
+   "es": "atar, unir",
+   "tier": 3,
+   "trigger": "",
+   "ex": "The enchantment bound the sword to me."
+  },
+  {
+   "base": "strive",
+   "past": "strove",
+   "pp": "striven",
+   "es": "esforzarse",
+   "tier": 3,
+   "trigger": "",
+   "ex": "I strove to finish the castle."
+  },
+  {
+   "base": "undo",
+   "past": "undid",
+   "pp": "undone",
+   "es": "deshacer",
+   "tier": 3,
+   "trigger": "",
+   "ex": "I undid my mistake."
+  },
+  {
+   "base": "withdraw",
+   "past": "withdrew",
+   "pp": "withdrawn",
+   "es": "retirar(se)",
+   "tier": 3,
+   "trigger": "",
+   "ex": "The army withdrew from the village."
+  },
+  {
+   "base": "foresee",
+   "past": "foresaw",
+   "pp": "foreseen",
+   "es": "prever",
+   "tier": 3,
+   "trigger": "",
+   "ex": "I foresaw the attack."
+  },
+  {
+   "base": "shrink",
+   "past": "shrank",
+   "pp": "shrunk",
+   "es": "encoger",
+   "tier": 3,
+   "trigger": "",
+   "ex": "The slime shrank after the fight."
+  },
+  {
+   "base": "wring",
+   "past": "wrung",
+   "pp": "wrung",
+   "es": "retorcer, escurrir",
+   "tier": 3,
+   "trigger": "",
+   "ex": "I wrung out the wet cloth."
+  },
+  {
+   "base": "overcome",
+   "past": "overcame",
+   "pp": "overcome",
+   "es": "superar, vencer",
+   "tier": 3,
+   "trigger": "",
+   "ex": "I overcame the Ender Dragon."
+  },
+  {
+   "base": "slink",
+   "past": "slunk",
+   "pp": "slunk",
+   "es": "escabullirse",
+   "tier": 3,
+   "trigger": "",
+   "ex": "The thief slunk past the guards."
+  },
+  {
+   "base": "wind",
+   "past": "wound",
+   "pp": "wound",
+   "es": "enrollar, serpentear",
+   "tier": 3,
+   "trigger": "",
+   "ex": "The path wound through the hills."
+  },
+  {
+   "base": "bid",
+   "past": "bid",
+   "pp": "bid",
+   "es": "ofrecer, pujar",
+   "tier": 3,
+   "trigger": "",
+   "ex": "He bid ten emeralds for the map."
+  }
+ ],
+ "words": [
+  {
+   "word": "drizzle",
+   "es": "llovizna",
+   "tier": 1,
+   "ctx": "rain",
+   "ex": "A light drizzle fell over the plains."
+  },
+  {
+   "word": "petrichor",
+   "es": "olor a tierra mojada tras la lluvia",
+   "tier": 2,
+   "ctx": "rain",
+   "ex": "I love the petrichor after the storm."
+  },
+  {
+   "word": "pluviophile",
+   "es": "amante de la lluvia",
+   "tier": 3,
+   "ctx": "rain",
+   "ex": "A pluviophile enjoys rainy days."
+  },
+  {
+   "word": "cacophony",
+   "es": "ruido estridente y desordenado",
+   "tier": 2,
+   "ctx": "thunder",
+   "ex": "The thunder was a cacophony in the valley."
+  },
+  {
+   "word": "tempestuous",
+   "es": "tormentoso, turbulento",
+   "tier": 3,
+   "ctx": "thunder",
+   "ex": "It was a tempestuous night."
+  },
+  {
+   "word": "nocturnal",
+   "es": "nocturno",
+   "tier": 1,
+   "ctx": "night",
+   "ex": "Bats are nocturnal animals."
+  },
+  {
+   "word": "noctilucent",
+   "es": "que brilla de noche",
+   "tier": 3,
+   "ctx": "night",
+   "ex": "Noctilucent clouds glowed in the sky."
+  },
+  {
+   "word": "gloaming",
+   "es": "crepúsculo (palabra literaria)",
+   "tier": 2,
+   "ctx": "dusk",
+   "ex": "We returned in the gloaming."
+  },
+  {
+   "word": "crepuscular",
+   "es": "relativo al crepúsculo",
+   "tier": 3,
+   "ctx": "dusk",
+   "ex": "Crepuscular light covered the hills."
+  },
+  {
+   "word": "daybreak",
+   "es": "amanecer",
+   "tier": 1,
+   "ctx": "dawn",
+   "ex": "We left at daybreak."
+  },
+  {
+   "word": "aurora",
+   "es": "luz del alba",
+   "tier": 2,
+   "ctx": "dawn",
+   "ex": "The aurora painted the sky pink."
+  },
+  {
+   "word": "matutinal",
+   "es": "propio de la mañana",
+   "tier": 3,
+   "ctx": "dawn",
+   "ex": "A matutinal mist covered the lake."
+  },
+  {
+   "word": "subterranean",
+   "es": "subterráneo",
+   "tier": 2,
+   "ctx": "cave",
+   "ex": "I explored a subterranean river."
+  },
+  {
+   "word": "cavernous",
+   "es": "enorme y hueco, como una caverna",
+   "tier": 2,
+   "ctx": "cave",
+   "ex": "The cave was dark and cavernous."
+  },
+  {
+   "word": "speleology",
+   "es": "estudio y exploración de cuevas",
+   "tier": 3,
+   "ctx": "cave",
+   "ex": "Speleology is the science of caves."
+  },
+  {
+   "word": "abyss",
+   "es": "abismo",
+   "tier": 2,
+   "ctx": "deep",
+   "ex": "I stared into the abyss."
+  },
+  {
+   "word": "fathomless",
+   "es": "insondable",
+   "tier": 3,
+   "ctx": "deep",
+   "ex": "The ravine looked fathomless."
+  },
+  {
+   "word": "chthonic",
+   "es": "relativo al inframundo",
+   "tier": 3,
+   "ctx": "deep",
+   "ex": "A chthonic silence filled the tunnel."
+  },
+  {
+   "word": "infernal",
+   "es": "infernal",
+   "tier": 2,
+   "ctx": "nether",
+   "ex": "The infernal heat was unbearable."
+  },
+  {
+   "word": "sulfurous",
+   "es": "sulfuroso",
+   "tier": 3,
+   "ctx": "nether",
+   "ex": "A sulfurous smell filled the air."
+  },
+  {
+   "word": "brimstone",
+   "es": "azufre (arcaico)",
+   "tier": 3,
+   "ctx": "nether",
+   "ex": "Fire and brimstone rained down."
+  },
+  {
+   "word": "void",
+   "es": "vacío",
+   "tier": 1,
+   "ctx": "end",
+   "ex": "The island floats above the void."
+  },
+  {
+   "word": "ethereal",
+   "es": "etéreo, delicado",
+   "tier": 2,
+   "ctx": "end",
+   "ex": "The End has an ethereal silence."
+  },
+  {
+   "word": "liminal",
+   "es": "de umbral, entre dos estados",
+   "tier": 3,
+   "ctx": "end",
+   "ex": "The portal felt like a liminal place."
+  },
+  {
+   "word": "vertigo",
+   "es": "vértigo",
+   "tier": 2,
+   "ctx": "high",
+   "ex": "I felt vertigo on the mountain."
+  },
+  {
+   "word": "lofty",
+   "es": "elevado, alto",
+   "tier": 2,
+   "ctx": "high",
+   "ex": "We climbed to a lofty peak."
+  },
+  {
+   "word": "empyrean",
+   "es": "el cielo más alto",
+   "tier": 3,
+   "ctx": "high",
+   "ex": "He gazed at the empyrean above."
+  },
+  {
+   "word": "submerged",
+   "es": "sumergido",
+   "tier": 1,
+   "ctx": "water",
+   "ex": "The temple is submerged in the ocean."
+  },
+  {
+   "word": "buoyant",
+   "es": "que flota",
+   "tier": 2,
+   "ctx": "water",
+   "ex": "The boat is light and buoyant."
+  },
+  {
+   "word": "limpid",
+   "es": "cristalino, transparente",
+   "tier": 3,
+   "ctx": "water",
+   "ex": "The water was limpid and blue."
+  },
+  {
+   "word": "ember",
+   "es": "brasa",
+   "tier": 1,
+   "ctx": "fire",
+   "ex": "A single ember was still glowing."
+  },
+  {
+   "word": "smoulder",
+   "es": "arder sin llama",
+   "tier": 2,
+   "ctx": "fire",
+   "ex": "The wood continued to smoulder."
+  },
+  {
+   "word": "conflagration",
+   "es": "gran incendio",
+   "tier": 3,
+   "ctx": "fire",
+   "ex": "A conflagration destroyed the village."
+  },
+  {
+   "word": "perilous",
+   "es": "peligroso",
+   "tier": 2,
+   "ctx": "low_health",
+   "ex": "It was a perilous journey."
+  },
+  {
+   "word": "precarious",
+   "es": "precario, inestable",
+   "tier": 2,
+   "ctx": "low_health",
+   "ex": "My situation is precarious."
+  },
+  {
+   "word": "moribund",
+   "es": "moribundo",
+   "tier": 3,
+   "ctx": "low_health",
+   "ex": "The moribund fire barely glowed."
+  },
+  {
+   "word": "serendipity",
+   "es": "hallazgo afortunado e inesperado",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "It was pure serendipity."
+  },
+  {
+   "word": "ephemeral",
+   "es": "efímero",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "The sunset was ephemeral."
+  },
+  {
+   "word": "ineffable",
+   "es": "inefable, imposible de expresar",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "The view had an ineffable beauty."
+  },
+  {
+   "word": "mellifluous",
+   "es": "dulce y suave al oído",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "A mellifluous voice sang softly."
+  },
+  {
+   "word": "quixotic",
+   "es": "idealista y poco práctico",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "Building a castle in a day is quixotic."
+  },
+  {
+   "word": "halcyon",
+   "es": "plácido, de tiempos felices",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "We remember the halcyon days."
+  },
+  {
+   "word": "journey",
+   "es": "viaje, travesía",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "The journey took three days."
+  },
+  {
+   "word": "adventure",
+   "es": "aventura",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "Every cave is a new adventure."
+  },
+  {
+   "word": "treasure",
+   "es": "tesoro",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "We found a hidden treasure."
+  },
+  {
+   "word": "danger",
+   "es": "peligro",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "There is danger in the dark."
+  },
+  {
+   "word": "brave",
+   "es": "valiente",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "She was brave and never ran away."
+  },
+  {
+   "word": "shelter",
+   "es": "refugio",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "We built a shelter before night."
+  },
+  {
+   "word": "tool",
+   "es": "herramienta",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "A good tool saves time."
+  },
+  {
+   "word": "hunger",
+   "es": "hambre",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "Hunger made me return to the farm."
+  },
+  {
+   "word": "strange",
+   "es": "extraño, raro",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "I heard a strange sound."
+  },
+  {
+   "word": "ancient",
+   "es": "antiguo",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "We found an ancient temple."
+  },
+  {
+   "word": "hidden",
+   "es": "oculto, escondido",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "The door was hidden behind a wall."
+  },
+  {
+   "word": "map",
+   "es": "mapa",
+   "tier": 1,
+   "ctx": "any",
+   "ex": "I drew a map of the island."
+  },
+  {
+   "word": "storm",
+   "es": "tormenta",
+   "tier": 1,
+   "ctx": "thunder",
+   "ex": "A storm is coming."
+  },
+  {
+   "word": "lightning",
+   "es": "relámpago, rayo",
+   "tier": 1,
+   "ctx": "thunder",
+   "ex": "Lightning lit up the sky."
+  },
+  {
+   "word": "thunder",
+   "es": "trueno",
+   "tier": 1,
+   "ctx": "thunder",
+   "ex": "The thunder shook the windows."
+  },
+  {
+   "word": "puddle",
+   "es": "charco",
+   "tier": 1,
+   "ctx": "rain",
+   "ex": "I jumped in a puddle."
+  },
+  {
+   "word": "umbrella",
+   "es": "paraguas",
+   "tier": 1,
+   "ctx": "rain",
+   "ex": "Take an umbrella, it's raining."
+  },
+  {
+   "word": "raindrop",
+   "es": "gota de lluvia",
+   "tier": 1,
+   "ctx": "rain",
+   "ex": "A raindrop fell on my hand."
+  },
+  {
+   "word": "darkness",
+   "es": "oscuridad",
+   "tier": 1,
+   "ctx": "night",
+   "ex": "Darkness covered the forest."
+  },
+  {
+   "word": "moonlight",
+   "es": "luz de luna",
+   "tier": 1,
+   "ctx": "night",
+   "ex": "The lake shone in the moonlight."
+  },
+  {
+   "word": "shadow",
+   "es": "sombra",
+   "tier": 1,
+   "ctx": "night",
+   "ex": "A shadow moved behind the tree."
+  },
+  {
+   "word": "sunset",
+   "es": "puesta de sol",
+   "tier": 1,
+   "ctx": "dusk",
+   "ex": "We watched the sunset from the hill."
+  },
+  {
+   "word": "twilight",
+   "es": "crepúsculo",
+   "tier": 1,
+   "ctx": "dusk",
+   "ex": "The twilight was orange and pink."
+  },
+  {
+   "word": "sunrise",
+   "es": "amanecer, salida del sol",
+   "tier": 1,
+   "ctx": "dawn",
+   "ex": "The sunrise was beautiful."
+  },
+  {
+   "word": "fog",
+   "es": "niebla",
+   "tier": 1,
+   "ctx": "dawn",
+   "ex": "A thick fog covered the village."
+  },
+  {
+   "word": "morning",
+   "es": "mañana",
+   "tier": 1,
+   "ctx": "dawn",
+   "ex": "Good morning! Time to work."
+  },
+  {
+   "word": "tunnel",
+   "es": "túnel",
+   "tier": 1,
+   "ctx": "cave",
+   "ex": "The tunnel was long and narrow."
+  },
+  {
+   "word": "echo",
+   "es": "eco",
+   "tier": 1,
+   "ctx": "cave",
+   "ex": "My voice made an echo."
+  },
+  {
+   "word": "dungeon",
+   "es": "mazmorra",
+   "tier": 1,
+   "ctx": "cave",
+   "ex": "The dungeon was full of monsters."
+  },
+  {
+   "word": "depth",
+   "es": "profundidad",
+   "tier": 1,
+   "ctx": "deep",
+   "ex": "The depth of the mine surprised me."
+  },
+  {
+   "word": "bottom",
+   "es": "fondo",
+   "tier": 1,
+   "ctx": "deep",
+   "ex": "I reached the bottom of the ravine."
+  },
+  {
+   "word": "lava",
+   "es": "lava",
+   "tier": 1,
+   "ctx": "nether",
+   "ex": "The lava was bright orange."
+  },
+  {
+   "word": "flame",
+   "es": "llama",
+   "tier": 1,
+   "ctx": "nether",
+   "ex": "A flame burned in the dark."
+  },
+  {
+   "word": "heat",
+   "es": "calor",
+   "tier": 1,
+   "ctx": "nether",
+   "ex": "The heat was unbearable."
+  },
+  {
+   "word": "dragon",
+   "es": "dragón",
+   "tier": 1,
+   "ctx": "end",
+   "ex": "The dragon flew over the island."
+  },
+  {
+   "word": "island",
+   "es": "isla",
+   "tier": 1,
+   "ctx": "end",
+   "ex": "A small island floated in space."
+  },
+  {
+   "word": "edge",
+   "es": "borde",
+   "tier": 1,
+   "ctx": "end",
+   "ex": "Be careful at the edge!"
+  },
+  {
+   "word": "mountain",
+   "es": "montaña",
+   "tier": 1,
+   "ctx": "high",
+   "ex": "We climbed the mountain."
+  },
+  {
+   "word": "cliff",
+   "es": "acantilado",
+   "tier": 1,
+   "ctx": "high",
+   "ex": "He stood at the edge of the cliff."
+  },
+  {
+   "word": "peak",
+   "es": "cima, pico",
+   "tier": 1,
+   "ctx": "high",
+   "ex": "The peak was covered in snow."
+  },
+  {
+   "word": "cloud",
+   "es": "nube",
+   "tier": 1,
+   "ctx": "high",
+   "ex": "A cloud covered the sun."
+  },
+  {
+   "word": "wave",
+   "es": "ola",
+   "tier": 1,
+   "ctx": "water",
+   "ex": "A big wave hit the boat."
+  },
+  {
+   "word": "ocean",
+   "es": "océano",
+   "tier": 1,
+   "ctx": "water",
+   "ex": "The ocean is deep and blue."
+  },
+  {
+   "word": "current",
+   "es": "corriente",
+   "tier": 1,
+   "ctx": "water",
+   "ex": "The current carried me away."
+  },
+  {
+   "word": "shore",
+   "es": "orilla, costa",
+   "tier": 1,
+   "ctx": "water",
+   "ex": "We swam back to the shore."
+  },
+  {
+   "word": "smoke",
+   "es": "humo",
+   "tier": 1,
+   "ctx": "fire",
+   "ex": "Smoke rose from the chimney."
+  },
+  {
+   "word": "ash",
+   "es": "ceniza",
+   "tier": 1,
+   "ctx": "fire",
+   "ex": "Ash covered the ground."
+  },
+  {
+   "word": "spark",
+   "es": "chispa",
+   "tier": 1,
+   "ctx": "fire",
+   "ex": "A spark started the fire."
+  },
+  {
+   "word": "wounded",
+   "es": "herido",
+   "tier": 1,
+   "ctx": "low_health",
+   "ex": "The wounded knight rested."
+  },
+  {
+   "word": "weak",
+   "es": "débil",
+   "tier": 1,
+   "ctx": "low_health",
+   "ex": "I felt weak and tired."
+  },
+  {
+   "word": "survive",
+   "es": "sobrevivir",
+   "tier": 1,
+   "ctx": "low_health",
+   "ex": "I must survive until morning."
+  },
+  {
+   "word": "resilient",
+   "es": "resistente, que se recupera",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "The village was resilient after the attack."
+  },
+  {
+   "word": "meticulous",
+   "es": "meticuloso",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "He is meticulous with his farm."
+  },
+  {
+   "word": "tenacious",
+   "es": "tenaz",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "A tenacious miner never gives up."
+  },
+  {
+   "word": "pragmatic",
+   "es": "práctico, realista",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "A pragmatic builder uses simple materials."
+  },
+  {
+   "word": "diligent",
+   "es": "diligente, aplicado",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "She is a diligent student."
+  },
+  {
+   "word": "ubiquitous",
+   "es": "omnipresente",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "Zombies are ubiquitous at night."
+  },
+  {
+   "word": "candid",
+   "es": "sincero",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "He gave a candid answer."
+  },
+  {
+   "word": "elusive",
+   "es": "difícil de atrapar",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "The rare fish was elusive."
+  },
+  {
+   "word": "scarce",
+   "es": "escaso",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "Diamonds are scarce."
+  },
+  {
+   "word": "abundant",
+   "es": "abundante",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "Trees are abundant in the forest."
+  },
+  {
+   "word": "enigma",
+   "es": "enigma",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "The old tower is an enigma."
+  },
+  {
+   "word": "peculiar",
+   "es": "peculiar, extraño",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "What a peculiar smell!"
+  },
+  {
+   "word": "vivid",
+   "es": "vívido, intenso",
+   "tier": 2,
+   "ctx": "any",
+   "ex": "I have a vivid memory of that night."
+  },
+  {
+   "word": "torrential",
+   "es": "torrencial",
+   "tier": 2,
+   "ctx": "rain",
+   "ex": "Torrential rain flooded the path."
+  },
+  {
+   "word": "downpour",
+   "es": "aguacero",
+   "tier": 2,
+   "ctx": "rain",
+   "ex": "We got caught in a downpour."
+  },
+  {
+   "word": "soggy",
+   "es": "empapado, blando por la humedad",
+   "tier": 2,
+   "ctx": "rain",
+   "ex": "My boots are soggy."
+  },
+  {
+   "word": "ominous",
+   "es": "ominoso, de mal agüero",
+   "tier": 2,
+   "ctx": "thunder",
+   "ex": "An ominous sky warned us."
+  },
+  {
+   "word": "rumble",
+   "es": "retumbar, estruendo",
+   "tier": 2,
+   "ctx": "thunder",
+   "ex": "I heard a rumble in the distance."
+  },
+  {
+   "word": "deafening",
+   "es": "ensordecedor",
+   "tier": 2,
+   "ctx": "thunder",
+   "ex": "The thunder was deafening."
+  },
+  {
+   "word": "eerie",
+   "es": "inquietante, misterioso",
+   "tier": 2,
+   "ctx": "night",
+   "ex": "The forest was eerie at night."
+  },
+  {
+   "word": "lantern",
+   "es": "farol, linterna",
+   "tier": 2,
+   "ctx": "night",
+   "ex": "I carried a lantern through the cave."
+  },
+  {
+   "word": "hush",
+   "es": "silencio, calma",
+   "tier": 2,
+   "ctx": "night",
+   "ex": "A hush fell over the village."
+  },
+  {
+   "word": "dim",
+   "es": "tenue, poco iluminado",
+   "tier": 2,
+   "ctx": "dusk",
+   "ex": "The room was dim."
+  },
+  {
+   "word": "waning",
+   "es": "menguante",
+   "tier": 2,
+   "ctx": "dusk",
+   "ex": "A waning moon rose in the sky."
+  },
+  {
+   "word": "dew",
+   "es": "rocío",
+   "tier": 2,
+   "ctx": "dawn",
+   "ex": "The grass was wet with dew."
+  },
+  {
+   "word": "radiant",
+   "es": "radiante",
+   "tier": 2,
+   "ctx": "dawn",
+   "ex": "The sky was radiant at dawn."
+  },
+  {
+   "word": "horizon",
+   "es": "horizonte",
+   "tier": 2,
+   "ctx": "dawn",
+   "ex": "The sun rose over the horizon."
+  },
+  {
+   "word": "stalactite",
+   "es": "estalactita",
+   "tier": 2,
+   "ctx": "cave",
+   "ex": "A stalactite hangs from the ceiling."
+  },
+  {
+   "word": "stalagmite",
+   "es": "estalagmita",
+   "tier": 2,
+   "ctx": "cave",
+   "ex": "A stalagmite grows from the floor."
+  },
+  {
+   "word": "labyrinth",
+   "es": "laberinto",
+   "tier": 2,
+   "ctx": "cave",
+   "ex": "I got lost in the labyrinth."
+  },
+  {
+   "word": "cramped",
+   "es": "apretado, estrecho",
+   "tier": 2,
+   "ctx": "cave",
+   "ex": "The tunnel was cramped."
+  },
+  {
+   "word": "profound",
+   "es": "profundo, intenso",
+   "tier": 2,
+   "ctx": "deep",
+   "ex": "A profound silence filled the mine."
+  },
+  {
+   "word": "murky",
+   "es": "turbio, oscuro",
+   "tier": 2,
+   "ctx": "deep",
+   "ex": "The water was murky."
+  },
+  {
+   "word": "sunken",
+   "es": "hundido",
+   "tier": 2,
+   "ctx": "deep",
+   "ex": "We found a sunken ship."
+  },
+  {
+   "word": "scorching",
+   "es": "abrasador",
+   "tier": 2,
+   "ctx": "nether",
+   "ex": "The scorching heat burned my skin."
+  },
+  {
+   "word": "molten",
+   "es": "fundido",
+   "tier": 2,
+   "ctx": "nether",
+   "ex": "Molten rock flowed below."
+  },
+  {
+   "word": "barren",
+   "es": "yermo, estéril",
+   "tier": 2,
+   "ctx": "nether",
+   "ex": "The land was barren."
+  },
+  {
+   "word": "desolate",
+   "es": "desolado",
+   "tier": 2,
+   "ctx": "end",
+   "ex": "The island was desolate."
+  },
+  {
+   "word": "obsidian",
+   "es": "obsidiana",
+   "tier": 2,
+   "ctx": "end",
+   "ex": "The portal is made of obsidian."
+  },
+  {
+   "word": "stark",
+   "es": "austero, crudo",
+   "tier": 2,
+   "ctx": "end",
+   "ex": "The stark landscape was silent."
+  },
+  {
+   "word": "summit",
+   "es": "cumbre",
+   "tier": 2,
+   "ctx": "high",
+   "ex": "We reached the summit at noon."
+  },
+  {
+   "word": "precipice",
+   "es": "precipicio",
+   "tier": 2,
+   "ctx": "high",
+   "ex": "He stood on the edge of a precipice."
+  },
+  {
+   "word": "windswept",
+   "es": "azotado por el viento",
+   "tier": 2,
+   "ctx": "high",
+   "ex": "A windswept hill with no trees."
+  },
+  {
+   "word": "altitude",
+   "es": "altitud",
+   "tier": 2,
+   "ctx": "high",
+   "ex": "The air is thin at this altitude."
+  },
+  {
+   "word": "tide",
+   "es": "marea",
+   "tier": 2,
+   "ctx": "water",
+   "ex": "The tide came in quickly."
+  },
+  {
+   "word": "ripple",
+   "es": "onda, ondulación",
+   "tier": 2,
+   "ctx": "water",
+   "ex": "A ripple spread across the lake."
+  },
+  {
+   "word": "brine",
+   "es": "agua salada, salmuera",
+   "tier": 2,
+   "ctx": "water",
+   "ex": "The sea smelled of brine."
+  },
+  {
+   "word": "scorch",
+   "es": "chamuscar, quemar la superficie",
+   "tier": 2,
+   "ctx": "fire",
+   "ex": "The fire scorched the grass."
+  },
+  {
+   "word": "cinder",
+   "es": "pavesa, ceniza ardiente",
+   "tier": 2,
+   "ctx": "fire",
+   "ex": "A cinder fell on the floor."
+  },
+  {
+   "word": "fragile",
+   "es": "frágil",
+   "tier": 2,
+   "ctx": "low_health",
+   "ex": "I felt fragile after the fall."
+  },
+  {
+   "word": "frail",
+   "es": "débil, delicado",
+   "tier": 2,
+   "ctx": "low_health",
+   "ex": "The old miner was frail."
+  },
+  {
+   "word": "desperate",
+   "es": "desesperado",
+   "tier": 2,
+   "ctx": "low_health",
+   "ex": "I made a desperate escape."
+  },
+  {
+   "word": "perspicacious",
+   "es": "perspicaz",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "A perspicacious villager noticed the trap."
+  },
+  {
+   "word": "tenuous",
+   "es": "tenue, endeble",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "The bridge was a tenuous rope."
+  },
+  {
+   "word": "ostensible",
+   "es": "aparente, supuesto",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "His ostensible reason was a trade."
+  },
+  {
+   "word": "laconic",
+   "es": "lacónico, de pocas palabras",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "The guard gave a laconic reply."
+  },
+  {
+   "word": "recalcitrant",
+   "es": "reacio, rebelde",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "The mule was recalcitrant."
+  },
+  {
+   "word": "magnanimous",
+   "es": "magnánimo, generoso",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "The king was magnanimous."
+  },
+  {
+   "word": "obstinate",
+   "es": "obstinado",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "The obstinate miner would not stop."
+  },
+  {
+   "word": "sagacious",
+   "es": "sagaz",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "A sagacious leader plans ahead."
+  },
+  {
+   "word": "ebullient",
+   "es": "exultante, lleno de entusiasmo",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "I was ebullient after finding diamonds."
+  },
+  {
+   "word": "equanimity",
+   "es": "ecuanimidad, calma",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "He faced danger with equanimity."
+  },
+  {
+   "word": "perfunctory",
+   "es": "superficial, hecho por cumplir",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "The guard made a perfunctory check."
+  },
+  {
+   "word": "ameliorate",
+   "es": "mejorar, aliviar",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "Armor can ameliorate the damage."
+  },
+  {
+   "word": "eloquent",
+   "es": "elocuente",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "The librarian gave an eloquent speech."
+  },
+  {
+   "word": "pernicious",
+   "es": "pernicioso, muy dañino",
+   "tier": 3,
+   "ctx": "any",
+   "ex": "Lava is pernicious to careless players."
+  },
+  {
+   "word": "inundate",
+   "es": "inundar",
+   "tier": 3,
+   "ctx": "rain",
+   "ex": "The river will inundate the fields."
+  },
+  {
+   "word": "sodden",
+   "es": "empapado",
+   "tier": 3,
+   "ctx": "rain",
+   "ex": "Our sodden cloaks were heavy."
+  },
+  {
+   "word": "foreboding",
+   "es": "presagio, mal presentimiento",
+   "tier": 3,
+   "ctx": "thunder",
+   "ex": "I felt a sense of foreboding."
+  },
+  {
+   "word": "reverberate",
+   "es": "resonar, reverberar",
+   "tier": 3,
+   "ctx": "thunder",
+   "ex": "The thunder reverberated in the valley."
+  },
+  {
+   "word": "cataclysmic",
+   "es": "catastrófico",
+   "tier": 3,
+   "ctx": "thunder",
+   "ex": "A cataclysmic storm hit the coast."
+  },
+  {
+   "word": "stygian",
+   "es": "tenebroso, oscuro como la Estigia",
+   "tier": 3,
+   "ctx": "night",
+   "ex": "A stygian darkness filled the cave."
+  },
+  {
+   "word": "tenebrous",
+   "es": "tenebroso, sombrío",
+   "tier": 3,
+   "ctx": "night",
+   "ex": "A tenebrous fog covered the swamp."
+  },
+  {
+   "word": "vespertine",
+   "es": "vespertino, de la tarde",
+   "tier": 3,
+   "ctx": "dusk",
+   "ex": "We heard vespertine bells."
+  },
+  {
+   "word": "penumbra",
+   "es": "penumbra",
+   "tier": 3,
+   "ctx": "dusk",
+   "ex": "The room was in penumbra."
+  },
+  {
+   "word": "eventide",
+   "es": "atardecer (literario)",
+   "tier": 3,
+   "ctx": "dusk",
+   "ex": "They rested at eventide."
+  },
+  {
+   "word": "auroral",
+   "es": "relativo a la aurora",
+   "tier": 3,
+   "ctx": "dawn",
+   "ex": "An auroral glow lit the east."
+  },
+  {
+   "word": "diurnal",
+   "es": "diurno",
+   "tier": 3,
+   "ctx": "dawn",
+   "ex": "Chickens are diurnal animals."
+  },
+  {
+   "word": "grotto",
+   "es": "gruta",
+   "tier": 3,
+   "ctx": "cave",
+   "ex": "A small grotto hid the treasure."
+  },
+  {
+   "word": "sepulchral",
+   "es": "sepulcral, lúgubre",
+   "tier": 3,
+   "ctx": "cave",
+   "ex": "A sepulchral silence filled the tomb."
+  },
+  {
+   "word": "troglodyte",
+   "es": "cavernícola, habitante de cuevas",
+   "tier": 3,
+   "ctx": "cave",
+   "ex": "The troglodyte lived underground."
+  },
+  {
+   "word": "abysmal",
+   "es": "abismal, pésimo",
+   "tier": 3,
+   "ctx": "deep",
+   "ex": "The visibility was abysmal."
+  },
+  {
+   "word": "unfathomable",
+   "es": "insondable, incomprensible",
+   "tier": 3,
+   "ctx": "deep",
+   "ex": "The pit seemed unfathomable."
+  },
+  {
+   "word": "nadir",
+   "es": "punto más bajo",
+   "tier": 3,
+   "ctx": "deep",
+   "ex": "We reached the nadir of the mine."
+  },
+  {
+   "word": "pyroclastic",
+   "es": "piroclástico (de material volcánico)",
+   "tier": 3,
+   "ctx": "nether",
+   "ex": "A pyroclastic cloud covered the land."
+  },
+  {
+   "word": "perdition",
+   "es": "perdición, ruina",
+   "tier": 3,
+   "ctx": "nether",
+   "ex": "They fell into perdition."
+  },
+  {
+   "word": "incendiary",
+   "es": "incendiario",
+   "tier": 3,
+   "ctx": "nether",
+   "ex": "The ghast fired an incendiary ball."
+  },
+  {
+   "word": "interstellar",
+   "es": "interestelar",
+   "tier": 3,
+   "ctx": "end",
+   "ex": "An interstellar silence surrounded us."
+  },
+  {
+   "word": "celestial",
+   "es": "celestial",
+   "tier": 3,
+   "ctx": "end",
+   "ex": "The stars made a celestial map."
+  },
+  {
+   "word": "oblivion",
+   "es": "olvido, vacío total",
+   "tier": 3,
+   "ctx": "end",
+   "ex": "The void is oblivion."
+  },
+  {
+   "word": "eldritch",
+   "es": "extraño y sobrenatural",
+   "tier": 3,
+   "ctx": "end",
+   "ex": "An eldritch glow came from the portal."
+  },
+  {
+   "word": "vertiginous",
+   "es": "vertiginoso",
+   "tier": 3,
+   "ctx": "high",
+   "ex": "A vertiginous drop under my feet."
+  },
+  {
+   "word": "aerie",
+   "es": "nido de águila, lugar elevado",
+   "tier": 3,
+   "ctx": "high",
+   "ex": "The castle was an aerie in the clouds."
+  },
+  {
+   "word": "pellucid",
+   "es": "muy claro, translúcido",
+   "tier": 3,
+   "ctx": "water",
+   "ex": "The pool was pellucid."
+  },
+  {
+   "word": "briny",
+   "es": "salado",
+   "tier": 3,
+   "ctx": "water",
+   "ex": "A briny wind blew from the sea."
+  },
+  {
+   "word": "abyssal",
+   "es": "abisal, de las profundidades",
+   "tier": 3,
+   "ctx": "water",
+   "ex": "Abyssal fish live in the dark."
+  },
+  {
+   "word": "tidal",
+   "es": "de marea, mareal",
+   "tier": 3,
+   "ctx": "water",
+   "ex": "A tidal wave hit the coast."
+  },
+  {
+   "word": "pyre",
+   "es": "pira, hoguera funeraria",
+   "tier": 3,
+   "ctx": "fire",
+   "ex": "They lit a pyre on the beach."
+  },
+  {
+   "word": "incandescent",
+   "es": "incandescente",
+   "tier": 3,
+   "ctx": "fire",
+   "ex": "The iron was incandescent."
+  },
+  {
+   "word": "inferno",
+   "es": "infierno, gran incendio",
+   "tier": 3,
+   "ctx": "fire",
+   "ex": "The forest became an inferno."
+  },
+  {
+   "word": "combustion",
+   "es": "combustión",
+   "tier": 3,
+   "ctx": "fire",
+   "ex": "Combustion needs fuel and oxygen."
+  },
+  {
+   "word": "debilitated",
+   "es": "debilitado",
+   "tier": 3,
+   "ctx": "low_health",
+   "ex": "The poison left me debilitated."
+  },
+  {
+   "word": "gaunt",
+   "es": "demacrado",
+   "tier": 3,
+   "ctx": "low_health",
+   "ex": "His face was gaunt."
+  },
+  {
+   "word": "sesquipedalian",
+   "es": "que usa palabras muy largas",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "A sesquipedalian speech bored everyone."
+  },
+  {
+   "word": "defenestrate",
+   "es": "tirar a alguien por la ventana",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "He threatened to defenestrate the thief."
+  },
+  {
+   "word": "limerence",
+   "es": "estado de enamoramiento obsesivo",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "Limerence made him think only of her."
+  },
+  {
+   "word": "apricity",
+   "es": "calor del sol en invierno",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "I enjoyed the apricity of a cold day."
+  },
+  {
+   "word": "syzygy",
+   "es": "alineación de tres cuerpos celestes",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "The syzygy of sun, moon and earth is rare."
+  },
+  {
+   "word": "eunoia",
+   "es": "mente bella, buena voluntad",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "He greeted us with eunoia."
+  },
+  {
+   "word": "ultracrepidarian",
+   "es": "quien opina de lo que no sabe",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "An ultracrepidarian criticized the builder."
+  },
+  {
+   "word": "pulchritude",
+   "es": "belleza",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "The pulchritude of the valley amazed us."
+  },
+  {
+   "word": "susurrus",
+   "es": "susurro, murmullo",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "A susurrus came from the leaves."
+  },
+  {
+   "word": "lacuna",
+   "es": "laguna, vacío (en un texto o conocimiento)",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "The map had a lacuna in the north."
+  },
+  {
+   "word": "numinous",
+   "es": "numinoso, que inspira lo sagrado",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "The temple felt numinous."
+  },
+  {
+   "word": "pareidolia",
+   "es": "ver formas conocidas en cosas al azar",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "Pareidolia made me see a face in the rock."
+  },
+  {
+   "word": "phosphene",
+   "es": "fosfeno (luz que ves al cerrar los ojos)",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "I saw a phosphene after the flash."
+  },
+  {
+   "word": "ineluctable",
+   "es": "ineludible",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "The fall was ineluctable."
+  },
+  {
+   "word": "quiddity",
+   "es": "esencia, lo que hace a algo ser lo que es",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "The quiddity of a sword is its edge."
+  },
+  {
+   "word": "sempiternal",
+   "es": "eterno",
+   "tier": 4,
+   "ctx": "any",
+   "ex": "The sempiternal night never ended."
+  },
+  {
+   "word": "mizzle",
+   "es": "llovizna fina con niebla",
+   "tier": 4,
+   "ctx": "rain",
+   "ex": "A mizzle covered the moor."
+  },
+  {
+   "word": "pluvial",
+   "es": "pluvial, de la lluvia",
+   "tier": 4,
+   "ctx": "rain",
+   "ex": "Pluvial floods filled the canyon."
+  },
+  {
+   "word": "ombrophilous",
+   "es": "que prospera con la lluvia",
+   "tier": 4,
+   "ctx": "rain",
+   "ex": "Ombrophilous plants love wet jungles."
+  },
+  {
+   "word": "brontide",
+   "es": "ruido sordo como de trueno lejano",
+   "tier": 4,
+   "ctx": "thunder",
+   "ex": "A brontide rolled over the hills."
+  },
+  {
+   "word": "fulminate",
+   "es": "tronar, estallar con violencia",
+   "tier": 4,
+   "ctx": "thunder",
+   "ex": "The old king fulminated against traitors."
+  },
+  {
+   "word": "keraunophobia",
+   "es": "miedo a los rayos",
+   "tier": 4,
+   "ctx": "thunder",
+   "ex": "Keraunophobia kept her indoors."
+  },
+  {
+   "word": "noctivagant",
+   "es": "que vaga de noche",
+   "tier": 4,
+   "ctx": "night",
+   "ex": "A noctivagant traveler crossed the swamp."
+  },
+  {
+   "word": "lucifugous",
+   "es": "que huye de la luz",
+   "tier": 4,
+   "ctx": "night",
+   "ex": "Bats are lucifugous animals."
+  },
+  {
+   "word": "umbrageous",
+   "es": "sombreado, frondoso",
+   "tier": 4,
+   "ctx": "night",
+   "ex": "We rested in an umbrageous grove."
+  },
+  {
+   "word": "evensong",
+   "es": "canto o servicio vespertino",
+   "tier": 4,
+   "ctx": "dusk",
+   "ex": "The monks sang evensong."
+  },
+  {
+   "word": "heliacal",
+   "es": "relativo a la salida del sol con una estrella",
+   "tier": 4,
+   "ctx": "dawn",
+   "ex": "The heliacal rising marked the new year."
+  },
+  {
+   "word": "eoan",
+   "es": "relativo al amanecer",
+   "tier": 4,
+   "ctx": "dawn",
+   "ex": "An eoan light touched the peaks."
+  },
+  {
+   "word": "hypogean",
+   "es": "subterráneo, bajo tierra",
+   "tier": 4,
+   "ctx": "cave",
+   "ex": "Hypogean creatures live in the dark."
+  },
+  {
+   "word": "petrous",
+   "es": "pétreo, duro como la piedra",
+   "tier": 4,
+   "ctx": "cave",
+   "ex": "The wall was petrous and cold."
+  },
+  {
+   "word": "lithic",
+   "es": "relativo a la piedra",
+   "tier": 4,
+   "ctx": "cave",
+   "ex": "The lithic tools were ancient."
+  },
+  {
+   "word": "hadal",
+   "es": "relativo a las mayores profundidades del océano",
+   "tier": 4,
+   "ctx": "deep",
+   "ex": "The hadal zone is the deepest place."
+  },
+  {
+   "word": "bathypelagic",
+   "es": "de las profundidades marinas medias",
+   "tier": 4,
+   "ctx": "deep",
+   "ex": "Bathypelagic fish live without light."
+  },
+  {
+   "word": "unplumbed",
+   "es": "no sondeado, sin explorar",
+   "tier": 4,
+   "ctx": "deep",
+   "ex": "The lake was unplumbed."
+  },
+  {
+   "word": "plutonic",
+   "es": "profundo, ígneo (de las entrañas de la tierra)",
+   "tier": 4,
+   "ctx": "deep",
+   "ex": "Plutonic rock cooled below the surface."
+  },
+  {
+   "word": "pandemonium",
+   "es": "pandemonio, caos total",
+   "tier": 4,
+   "ctx": "nether",
+   "ex": "Pandemonium broke out in the fortress."
+  },
+  {
+   "word": "gehenna",
+   "es": "gehena, lugar de tormento",
+   "tier": 4,
+   "ctx": "nether",
+   "ex": "The Nether felt like gehenna."
+  },
+  {
+   "word": "adamantine",
+   "es": "inquebrantable, duro como el diamante",
+   "tier": 4,
+   "ctx": "nether",
+   "ex": "His will was adamantine."
+  },
+  {
+   "word": "sulphureous",
+   "es": "sulfuroso, de azufre",
+   "tier": 4,
+   "ctx": "nether",
+   "ex": "A sulphureous steam rose from the cracks."
+  },
+  {
+   "word": "eschaton",
+   "es": "el fin último de los tiempos",
+   "tier": 4,
+   "ctx": "end",
+   "ex": "The end felt like the eschaton."
+  },
+  {
+   "word": "oneiric",
+   "es": "onírico, de los sueños",
+   "tier": 4,
+   "ctx": "end",
+   "ex": "The island had an oneiric beauty."
+  },
+  {
+   "word": "aeonian",
+   "es": "eterno, que dura eones",
+   "tier": 4,
+   "ctx": "end",
+   "ex": "An aeonian silence fell."
+  },
+  {
+   "word": "cosmogony",
+   "es": "cosmogonía, teoría del origen del universo",
+   "tier": 4,
+   "ctx": "end",
+   "ex": "The book told a cosmogony of the world."
+  },
+  {
+   "word": "acrophobia",
+   "es": "miedo a las alturas",
+   "tier": 4,
+   "ctx": "high",
+   "ex": "Acrophobia stopped him at the ledge."
+  },
+  {
+   "word": "orogeny",
+   "es": "formación de montañas",
+   "tier": 4,
+   "ctx": "high",
+   "ex": "Orogeny built these mountains."
+  },
+  {
+   "word": "natatorial",
+   "es": "relativo a nadar",
+   "tier": 4,
+   "ctx": "water",
+   "ex": "A natatorial bird crossed the lake."
+  },
+  {
+   "word": "pelagic",
+   "es": "pelágico, del mar abierto",
+   "tier": 4,
+   "ctx": "water",
+   "ex": "Pelagic fish swim far from shore."
+  },
+  {
+   "word": "thalassic",
+   "es": "del mar, marino",
+   "tier": 4,
+   "ctx": "water",
+   "ex": "A thalassic breeze cooled the beach."
+  },
+  {
+   "word": "diluvian",
+   "es": "diluviano, relativo al diluvio",
+   "tier": 4,
+   "ctx": "water",
+   "ex": "Diluvian rains flooded the world."
+  },
+  {
+   "word": "ignis fatuus",
+   "es": "fuego fatuo, luz engañosa",
+   "tier": 4,
+   "ctx": "fire",
+   "ex": "An ignis fatuus lured the traveler."
+  },
+  {
+   "word": "conflagrate",
+   "es": "arder, incendiarse",
+   "tier": 4,
+   "ctx": "fire",
+   "ex": "The barn began to conflagrate."
+  },
+  {
+   "word": "phlogiston",
+   "es": "flogisto (antigua teoría del fuego)",
+   "tier": 4,
+   "ctx": "fire",
+   "ex": "Old scientists believed in phlogiston."
+  },
+  {
+   "word": "cauterize",
+   "es": "cauterizar, quemar una herida",
+   "tier": 4,
+   "ctx": "fire",
+   "ex": "They cauterized the wound with fire."
+  },
+  {
+   "word": "exsanguinate",
+   "es": "desangrar",
+   "tier": 4,
+   "ctx": "low_health",
+   "ex": "The wound could exsanguinate him."
+  },
+  {
+   "word": "cadaverous",
+   "es": "cadavérico, muy pálido",
+   "tier": 4,
+   "ctx": "low_health",
+   "ex": "His face was cadaverous."
+  },
+  {
+   "word": "valetudinarian",
+   "es": "persona enfermiza, obsesionada con su salud",
+   "tier": 4,
+   "ctx": "low_health",
+   "ex": "The valetudinarian rested all day."
+  }
+ ]
+}
