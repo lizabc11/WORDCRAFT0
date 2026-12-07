@@ -4,7 +4,6 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.event.player.ClientPlayerBlockBreakEvents;
 import net.fabricmc.fabric.api.event.player.AttackEntityCallback;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import org.slf4j.Logger;
@@ -21,7 +20,6 @@ public class Wordcraft implements ClientModInitializer {
 
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> Commands.register(dispatcher));
 		ClientTickEvents.END_CLIENT_TICK.register(Watcher::tick);
-		ClientPlayerBlockBreakEvents.AFTER.register(Watcher::onBreak);
 		UseBlockCallback.EVENT.register(Watcher::onUseBlock);
 		AttackEntityCallback.EVENT.register(Watcher::onAttack);
 		ClientLifecycleEvents.CLIENT_STOPPING.register(client -> Progress.save());

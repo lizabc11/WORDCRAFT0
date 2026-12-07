@@ -5,7 +5,6 @@ import java.util.List;
 import java.util.Random;
 import java.util.function.ToIntFunction;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.chat.Component;
@@ -88,20 +87,17 @@ final class Hints {
 	}
 
 	static void overlay(Component c) {
-		LocalPlayer p = Minecraft.getInstance().player;
-		if (p != null) p.displayClientMessage(c, true);
+		Compat.overlay(c);
 	}
 
 	static void gainXp(int n) {
 		int before = Progress.level();
 		Progress.d.xp += n;
 		int after = Progress.level();
-		LocalPlayer p = Minecraft.getInstance().player;
-		if (after > before && p != null) {
-			p.displayClientMessage(
+		if (after > before) {
+			Compat.chat(
 				t("[Wordcraft] ", ChatFormatting.GOLD)
-					.append(t("¡Subiste de nivel! Ahora eres " + Progress.levelName(after) + " (nivel " + after + "). Vendrán palabras más raras.", ChatFormatting.YELLOW)),
-				false);
+					.append(t("¡Subiste de nivel! Ahora eres " + Progress.levelName(after) + " (nivel " + after + "). Vendrán palabras más raras.", ChatFormatting.YELLOW)));
 		}
 	}
 
@@ -115,10 +111,12 @@ final class Hints {
 		if (lv.dimension() == Level.NETHER) c.add("nether");
 		else if (lv.dimension() == Level.END) c.add("end");
 		else if (lv.dimension() == Level.OVERWORLD) {
-			long t = lv.getDayTime() % 24000L;
-			if (t >= 12000 && t < 13500) c.add("dusk");
-			else if (t >= 13500 && t < 22500) c.add("night");
-			else if (t >= 22500 || t < 1000) c.add("dawn");
+			long t = Compat.dayTime(lv);
+			if (t >= 0) {
+				if (t >= 12000 && t < 13500) c.add("dusk");
+				else if (t >= 13500 && t < 22500) c.add("night");
+				else if (t >= 22500 || t < 1000) c.add("dawn");
+			}
 			if (p.getY() < 55 && !lv.canSeeSky(p.blockPosition())) c.add("cave");
 			if (p.getY() < 0) c.add("deep");
 			if (p.getY() > 120) c.add("high");

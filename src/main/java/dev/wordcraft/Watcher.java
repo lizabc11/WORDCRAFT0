@@ -6,6 +6,8 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.Entity;
@@ -26,6 +28,9 @@ final class Watcher {
 	private static double minVy;
 	private static int lastUseRemaining, lastUseTicks, tickCount;
 	private static Item lastUseItem = Items.AIR;
+	private static BlockPos targetPos;
+	private static BlockState targetState;
+	private static int targetAge;
 
 	private static void reset() {
 		wasSleeping = wasSwimming = wasSprinting = wasFlying = wasPassenger = wasBurning = false;
@@ -33,6 +38,7 @@ final class Watcher {
 		lastHealth = -1;
 		minVy = 0;
 		tickCount = 0;
+		targetPos = null;
 	}
 
 	static void tick(Minecraft mc) {
@@ -104,14 +110,46 @@ final class Watcher {
 		}
 		wasUsing = using;
 
+		// Romper bloques: el bloque que mirabas se convierte en aire
+		if (targetPos != null) {
+			targetAge++;
+			if (targetAge <= 10 && !targetState.isAir() && lv.getBlockState(targetPos).isAir()
+				&& p.blockPosition().distSqr(targetPos) < 64) {
+				onBreak(targetState);
+				targetPos = null;
+			} else if (targetAge > 10) {
+				targetPos = null;
+			}
+		}
+		HitResult hr = mc.hitResult;
+		if (hr instanceof BlockHitResult bhr && hr.getType() == HitResult.Type.BLOCK) {
+			BlockPos bp = bhr.getBlockPos();
+			BlockState bs = lv.getBlockState(bp);
+			if (!bs.isAir()) {
+				targetPos = bp.immutable();
+				targetState = bs;
+				targetAge = 0;
+			}
+		}
+
 		// Aviso ambiental cada ~45 segundos
 		if (tickCount % (20 * 45) == 0) Hints.ambient(p, lv);
 	}
 
-	static void onBreak(ClientLevel level, LocalPlayer player, BlockPos pos, BlockState state) {
-		if (state.is(BlockTags.DIAMOND_ORES) || state.is(BlockTags.GOLD_ORES) || state.is(BlockTags.IRON_ORES)
-			|| state.is(BlockTags.EMERALD_ORES) || state.is(BlockTags.LAPIS_ORES) || state.is(BlockTags.REDSTONE_ORES)
-			|| state.is(BlockTags.COPPER_ORES) || state.is(BlockTags.COAL_ORES)) {
+	private static boolean isOre(BlockState st) {
+		return st.is(Blocks.COAL_ORE) || st.is(Blocks.DEEPSLATE_COAL_ORE)
+			|| st.is(Blocks.IRON_ORE) || st.is(Blocks.DEEPSLATE_IRON_ORE)
+			|| st.is(Blocks.COPPER_ORE) || st.is(Blocks.DEEPSLATE_COPPER_ORE)
+			|| st.is(Blocks.GOLD_ORE) || st.is(Blocks.DEEPSLATE_GOLD_ORE) || st.is(Blocks.NETHER_GOLD_ORE)
+			|| st.is(Blocks.REDSTONE_ORE) || st.is(Blocks.DEEPSLATE_REDSTONE_ORE)
+			|| st.is(Blocks.EMERALD_ORE) || st.is(Blocks.DEEPSLATE_EMERALD_ORE)
+			|| st.is(Blocks.LAPIS_ORE) || st.is(Blocks.DEEPSLATE_LAPIS_ORE)
+			|| st.is(Blocks.DIAMOND_ORE) || st.is(Blocks.DEEPSLATE_DIAMOND_ORE)
+			|| st.is(Blocks.NETHER_QUARTZ_ORE) || st.is(Blocks.ANCIENT_DEBRIS);
+	}
+
+	static void onBreak(BlockState state) {
+		if (isOre(state)) {
 			Hints.trigger("find");
 		} else if (state.is(BlockTags.MINEABLE_WITH_SHOVEL)) {
 			Hints.trigger("dig");
